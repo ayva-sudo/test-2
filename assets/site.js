@@ -29,3 +29,8 @@ function set(i){if(i===cur)return;cur=i;lis.forEach(function(l,k){l.classList.to
 function upd(){if(innerWidth<=980)return;var r=tr.getBoundingClientRect(),span=tr.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/span));set(Math.min(lis.length-1,Math.floor(p*lis.length*.999)))}
 addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
 lis.forEach(function(l,k){l.addEventListener('click',function(){if(innerWidth<=980)return;var span=tr.offsetHeight-innerHeight;scrollTo({top:tr.getBoundingClientRect().top+scrollY+span*((k+.5)/lis.length),behavior:'smooth'})})})})();
+
+;(function(){var w=document.getElementById('cw'),d=document.getElementById('erpL');if(!w||!d)return;var L=JSON.parse(d.textContent),i=0,cur=w.firstElementChild;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function mk(x){var s=document.createElement('span');s.className='cn';s.innerHTML='<img src="assets/erp/pill-'+x[1]+'.png" style="width:'+x[2]+'em;height:'+x[3]+'em" alt=""><span>'+x[0]+'</span>';return s}
+w.style.width=cur.offsetWidth+'px';setInterval(function(){i=(i+1)%L.length;var n=mk(L[i]);n.style.position='absolute';w.appendChild(n);var nw=n.offsetWidth;w.style.width=nw+'px';requestAnimationFrame(function(){requestAnimationFrame(function(){cur.classList.add('out');cur.classList.remove('on');n.style.position='';n.classList.add('on');var o=cur;setTimeout(function(){o.remove()},500);cur=n})})},2200)})();
