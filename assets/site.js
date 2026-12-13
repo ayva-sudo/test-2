@@ -22,12 +22,10 @@ function runDemo(){var d=document.getElementById('demo');if(!d)return;
   t+=5200;at(t,function(){c1.classList.remove('show');c2.classList.remove('show')});t+=900;at(t,cycle)}
  cycle()}
 runDemo();
-/* ERP pill rotation (v6 list and logo sizes) */
-var w=document.getElementById('cnxW');if(w&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
- var L2=[["Epicor BisTrack","epicor",4.4,0.58],["DMSi Agility","dmsi-agility",4.17,0.62],["Epicor Prophet 21","epicor",4.4,0.58],["Infor CloudSuite","infor",2.57,1.01],["Microsoft Dynamics 365","dynamics365",0.84,1.15],["SAP S/4HANA","sap",2.29,1.14],["Epicor Eclipse","epicor",4.4,0.58],["Oracle NetSuite","netsuite",3.53,0.74],["Dynamics 365 Business Central","dynamics365",0.84,1.15]],i=0;
- L2.forEach(function(d){new Image().src='assets/erp/pill-'+d[1]+'.png'});
- function mk(d){var s=document.createElement('span');s.className='cn';s.innerHTML='<span class="lg"><img src="assets/erp/pill-'+d[1]+'.png" style="width:'+d[2]+'em;height:'+d[3]+'em" alt=""></span><span>'+d[0]+'</span>';return s}
- var cur=w.firstElementChild;w.style.width=cur.offsetWidth+'px';
- setInterval(function(){i=(i+1)%L2.length;var n=mk(L2[i]);w.appendChild(n);n.style.position='absolute';var nw=n.offsetWidth;w.style.width=nw+'px';
-  requestAnimationFrame(function(){cur.classList.add('out');cur.classList.remove('on');n.classList.add('on');n.style.position='';var o=cur;setTimeout(function(){o.remove()},500);cur=n})},2200)}
 })();
+/* How it works: scroll drives the active step; clicking a step jumps to it */
+(function(){var tr=document.querySelector('.howtrack');if(!tr)return;var lis=[].slice.call(tr.querySelectorAll('.hsteps>li')),pns=[].slice.call(tr.querySelectorAll('.pn')),cur=-1;
+function set(i){if(i===cur)return;cur=i;lis.forEach(function(l,k){l.classList.toggle('on',k===i)});pns.forEach(function(p,k){p.classList.toggle('on',k===i)})}
+function upd(){if(innerWidth<=980)return;var r=tr.getBoundingClientRect(),span=tr.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/span));set(Math.min(lis.length-1,Math.floor(p*lis.length*.999)))}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+lis.forEach(function(l,k){l.addEventListener('click',function(){if(innerWidth<=980)return;var span=tr.offsetHeight-innerHeight;scrollTo({top:tr.getBoundingClientRect().top+scrollY+span*((k+.5)/lis.length),behavior:'smooth'})})})})();

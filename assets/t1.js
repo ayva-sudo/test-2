@@ -1,0 +1,3 @@
+/* Test 1 sections ported verbatim into shadow roots (keeps v6 CSS from clashing with Test 2) */
+(function(){document.querySelectorAll('[data-t1]').forEach(function(h){var t=document.getElementById(h.getAttribute('data-t1'));if(!t||h.shadowRoot)return;var r=h.attachShadow({mode:'open'});r.appendChild(t.content.cloneNode(true));
+var els=[].slice.call(r.querySelectorAll('.rev,.pc'));var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){els.forEach(function(el,i){setTimeout(function(){el.classList.add('on')},el.classList.contains('pc')?150+i*120:80)});io.disconnect()}})},{threshold:.15});io.observe(h)})})();

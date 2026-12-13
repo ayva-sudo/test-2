@@ -13,3 +13,10 @@
 - Footer: big brick VENTURA at the very bottom. Navy is live in index.html; white variant preview is footer-white-preview.html (not in the zip). Bottom line text per Ayva; "675,092 order lines matched" was a modelled figure in v6 - confirm before launch.
 - Nav: liquid-glass pill. Frosted on scroll, flips to smoked glass over navy sections; SVG refraction (#lgf, assets/lg-map.b64 baked into the page) is Chromium-only, Safari/Firefox get the blur version.
 - Screenshots in refs/demo-hero-*, liquid-glass-*, footer-*. shots12.js regenerates them.
+
+## 12 Dec evening: audit pass (test2-critique-1212)
+- First screen (m1): flat white, h1 72px (real light-DOM h1), sub + both buttons under it, Test 1 demo on a dot grid, full-bleed ribbon inside 1440x900. Demo height is capped to the space left above the ribbon (v6demo.frag.html layout()).
+- How it works (m2): sticky numbered list + one product screen per step (scroll or click). Mobile: each step shows its screen inline.
+- m3 (results/proof) NOT applied. Photos and advisors heading left as they were.
+- Cleanup: all code-drawn SVGs deleted (assets/ill removed), demo glow and ERP halo removed, ERP logos in one row, two-tone headline only in the hero, dot eyebrows dropped, radii 12px/999px, one card shadow (--sh), demo amber/purple replaced with blue, mobile demo text >= 11px, no em/en dashes in titles/copy.
+- Rebuild: python3 build.py (uses v6demo.frag.html, t1-*.final.* and how_erp_helpers.py).
