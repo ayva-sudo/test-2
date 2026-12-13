@@ -1,0 +1,22 @@
+/* Scoop v3, 13 Dec 2026: white page card with rounded bottom corners on a navy base (intercomm.gr: ~12px corners, 14px line at ~64% white) */
+.rails{display:none}
+body.tuck footer.foot{position:relative!important;left:auto;right:auto;bottom:auto}
+html body main#stage{margin-bottom:0!important;transform:none!important;border-radius:0!important;box-shadow:none!important}
+.scard{position:relative;z-index:1;background:#fff;border-radius:0 0 12px 12px;overflow:clip}
+.foot.fn{padding-bottom:56px}
+.foot.fn .big{margin-bottom:0}
+.sbase{position:relative;z-index:0;background:#0B1838;margin-top:-12px;padding-top:12px;min-height:124px;display:flex;align-items:center}
+.sbase .wrap{width:100%}
+.sbase .fline{border:0!important;margin:0;padding:24px 0;font-size:14px;letter-spacing:.04em;color:rgba(255,255,255,.64);align-items:center}
+.sbase .fline>span:nth-child(2){display:none}
+.sbase .fline a{color:rgba(255,255,255,.64)!important;text-decoration:none}
+.sbase .fline a:hover{color:#fff!important}
+.sbase .fnav{display:flex;gap:28px;flex-wrap:wrap}
+/* homepage: navy break between the tile stack and the FAQ / CTA / logo zone */
+.zsep{position:relative;height:34px;background:#0B1838}
+.zsep::before,.zsep::after{content:"";position:absolute;left:0;right:0;height:12px;background:#fff}
+.zsep::before{top:0;border-radius:0 0 12px 12px}
+.zsep::after{bottom:0;border-radius:12px 12px 0 0}
+.duo{margin-bottom:10px!important}
+.zsep+.fx.f3{padding-top:104px}
+@media (max-width:860px){.sbase{min-height:108px}.sbase .fline{font-size:13px;gap:10px 20px}.sbase .fnav{gap:10px 18px}}
