@@ -1,0 +1,9 @@
+/* FAQ round 2 (13 Dec): square chips + dot points inside the v3 numbered list. 3px corners, no pills. */
+.f3 .ans p+p{margin-top:-24px}
+.f3 .fqc{display:flex;flex-wrap:wrap;gap:8px;padding:0 120px 36px 96px;margin-top:-20px}
+.f3 .fqc span{display:inline-block;padding:9px 14px;border:1px solid #D5DBE6;border-radius:3px;background:#F5F7FA;font:500 15px/1.2 "Space Grotesk",system-ui,sans-serif;color:#0B1838;letter-spacing:-.005em}
+.f3 .fqp{list-style:none;margin:-20px 0 0;padding:0 120px 36px 96px;max-width:60em}
+.f3 .fqp li{position:relative;padding-left:20px;font-size:18px;line-height:1.6;color:#566078}
+.f3 .fqp li+li{margin-top:6px}
+.f3 .fqp li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;background:#2F81EE;border-radius:1px}
+@media (max-width:860px){.f3 .fqc{padding:0 0 24px 44px;margin-top:-12px}.f3 .fqc span{font-size:14px;padding:8px 12px}.f3 .fqp{padding:0 0 24px 44px;margin-top:-12px}.f3 .fqp li{font-size:16px}.f3 .ans p+p{margin-top:-14px}}
