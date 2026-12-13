@@ -34,3 +34,11 @@ lis.forEach(function(l,k){l.addEventListener('click',function(){if(innerWidth<=9
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 function mk(x){var s=document.createElement('span');s.className='cn';s.innerHTML='<img src="assets/erp/pill-'+x[1]+'.png" style="width:'+x[2]+'em;height:'+x[3]+'em" alt=""><span>'+x[0]+'</span>';return s}
 w.style.width=cur.offsetWidth+'px';setInterval(function(){i=(i+1)%L.length;var n=mk(L[i]);n.style.position='absolute';w.appendChild(n);var nw=n.offsetWidth;w.style.width=nw+'px';requestAnimationFrame(function(){requestAnimationFrame(function(){cur.classList.add('out');cur.classList.remove('on');n.style.position='';n.classList.add('on');var o=cur;setTimeout(function(){o.remove()},500);cur=n})})},2200)})();
+
+/* nav-dd */
+;(function(){var b=document.querySelector('.nav .mb'),m=document.getElementById('mnav');
+if(b&&m){b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',o?'false':'true');m.hidden=o});
+m.addEventListener('click',function(e){if(e.target.closest('a')){b.setAttribute('aria-expanded','false');m.hidden=true}})}
+var d=document.querySelector('.nav .dd'),t=d&&d.querySelector('.ddt');
+if(d&&t){function st(v){t.setAttribute('aria-expanded',v)}d.addEventListener('mouseenter',function(){st('true')});d.addEventListener('mouseleave',function(){st('false')});d.addEventListener('focusin',function(){st('true')});d.addEventListener('focusout',function(e){if(!d.contains(e.relatedTarget))st('false')})}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(m&&!m.hidden){m.hidden=true;b.setAttribute('aria-expanded','false');b.focus()}if(d&&d.contains(document.activeElement))document.activeElement.blur()}})})();
