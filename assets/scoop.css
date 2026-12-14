@@ -19,4 +19,18 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 .zsep::after{bottom:0;border-radius:12px 12px 0 0}
 .duo{margin-bottom:10px!important}
 .zsep+.fx.f3{padding-top:104px}
+/* break-v4 (13 Dec): navy band behind the CTA card + VENTURA footer card. assets/popout.js scales both with scroll (same maths as the hero in short.js).
+   Static (no JS / reduced motion): cards at full width, small navy gap between them. */
+.zpop{position:relative;background:#0B1838;overflow:clip}
+/* no-line (13 Dec 20:17): FAQ + order ticker and the CTA card sit together on white; navy only below the CTA card */
+.zpop .zpq{background:linear-gradient(#fff calc(100% - 40px),#0B1838 calc(100% - 40px))}
+.zpop .zpq .cq{background:#fff;border-radius:0 0 12px 12px;overflow:clip;padding-bottom:96px}
+.zpop .zpf{margin-top:64px}
+.zpop .zpf footer.foot{border-radius:12px 12px 0 0;overflow:clip;transform-origin:50% 0;will-change:transform}
+@media (max-width:860px){.zpop .zpf{margin-top:40px}.zpop .zpq .cq{padding-bottom:64px}}
 @media (max-width:860px){.sbase{min-height:108px}.sbase .fline{font-size:13px;gap:10px 20px}.sbase .fnav{gap:10px 18px}}
+
+/* swen round (13 Dec 2026): anonymised case cards, single approved quote spans the row */
+.card .ph.lgo .t3big{font:500 clamp(56px,6vw,88px)/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.045em;color:var(--navy,#0B1838)}
+.a5v5 .r2>.q5:only-child{grid-column:1/-1}
+.a5v5 .r2>.q5:only-child blockquote{max-width:34em}
