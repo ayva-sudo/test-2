@@ -57,3 +57,7 @@ ul.dots li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height
 .qv4 .csq{margin:0;font-weight:500;font-size:clamp(26px,2.6vw,38px);line-height:1.15;letter-spacing:-.03em;color:#0B1838;max-width:none}
 .qv4 .cby{margin-top:16px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#5B6475}
 @media (max-width:860px){.qv4{padding-left:20px;margin-top:36px}.qv4 .csq{font-size:24px}}
+/* hero wide (13 Dec 20:45): title runs the full content width (photo width), byline ~60ch */
+.chd .h1{max-width:none}
+.chd .h1 br{display:none}
+.chd .clead{max-width:60ch}
