@@ -78,3 +78,5 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 .cv1 .pr small{display:block;margin-top:8px;font-size:14px;line-height:1.3;color:#5B6478}
 .cv1 .pr:hover b{color:#2F81EE}
 @media (max-width:860px){.cv1 .pr{grid-template-columns:112px 1fr;gap:16px;padding-right:14px}.cv1 .pr img{width:112px;height:100px}.cv1 .pr b{font-size:17px}.cv1 .pr small{font-size:13px;margin-top:6px}}
+/* case rows: let text set the row height on mobile (14 Dec) */
+@media (max-width:860px){.cv1 .pr{align-items:stretch}.cv1 .pr img,.cv1 .pr .lgp{height:auto;min-height:100px}.cv1 .pr>span:last-child{padding:12px 0;align-self:center}}

@@ -63,3 +63,7 @@ ul.dots li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height
 .chd .clead{max-width:60ch}
 .qv4.qv4b{margin-top:32px}
 @media (max-width:860px){.qv4.qv4b{margin-top:24px}}
+/* 3-stat strip (Richards, 14 Dec) */
+.cstats.c3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.cstats.c3{grid-template-columns:1fr}.cstats.c3>div,.cstats.c3>div:nth-child(3){border-left:0}.cstats.c3>div:nth-child(n+2){border-top:1px solid var(--line)}}
+.chd .h1{text-wrap:balance}
