@@ -52,3 +52,7 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 /* case list (13 Dec 20:37): navy squares get breathing room matching the arrow side */
 .dg4 .lst ul li a{padding-left:28px;padding-right:28px}
 @media (max-width:860px){.dg4 .lst ul li a{padding-left:18px;padding-right:18px}}
+
+/* case list squares (13 Dec 21:01): small "locations" label under 65+ / 50+ */
+.dg4 .lst .lg .t3{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1}
+.dg4 .lst .lg .t3 small{display:block;margin-top:4px;font:400 10px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.72)}
