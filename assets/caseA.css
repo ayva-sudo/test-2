@@ -61,3 +61,5 @@ ul.dots li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height
 .chd .h1{max-width:none}
 .chd .h1 br{display:none}
 .chd .clead{max-width:60ch}
+.qv4.qv4b{margin-top:32px}
+@media (max-width:860px){.qv4.qv4b{margin-top:24px}}

@@ -56,3 +56,7 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 /* case list squares (13 Dec 21:01): small "locations" label under 65+ / 50+ */
 .dg4 .lst .lg .t3{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1}
 .dg4 .lst .lg .t3 small{display:block;margin-top:4px;font:400 10px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.72)}
+/* squares: one tight centred group (13 Dec) */
+.dg4 .lst li a .lg{display:flex;align-items:center;justify-content:center;padding:0}
+.dg4 .lst li a .lg .t3{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;margin:0;padding:0;line-height:1;text-align:center}
+.dg4 .lst li a .lg .t3 small{display:block;margin:0;padding:0;line-height:1;font:400 10px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.72)}
