@@ -13,7 +13,7 @@ function measure(){
  a0=top(pq)-vh;aL=Math.max(1,vh*.55);                       // CTA card: zooms out as it scrolls into view
  b0=top(pf)-vh;bL=Math.max(1,Math.min(vh*.7,ms-b0));        // footer card: zooms in, finished by the bottom of the page
  upd()}
-function upd(){var y=scrollY,p=cl((y-a0)/aL),q=cl((y-b0)/bL);
+function upd(){var y=scrollY,p=cl((y-a0)/aL),q=cl((y-b0)/bL);if(q>.985)q=1;   // snap the last few px so no navy sliver is left under the VENTURA card
  var rb=(12+14*p).toFixed(1);cq.style.borderRadius='0 0 '+rb+'px '+rb+'px';   // CTA card stays full width on white (no navy above or beside it); only its bottom corners round into the navy
  ft.style.transform=q<1?'scale('+(.94+.06*q).toFixed(4)+')':'';
  var r=(12+14*(1-q)).toFixed(1);ft.style.borderRadius=r+'px '+r+'px 0 0'}

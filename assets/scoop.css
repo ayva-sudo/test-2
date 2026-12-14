@@ -34,3 +34,18 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 .card .ph.lgo .t3big{font:500 clamp(56px,6vw,88px)/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.045em;color:var(--navy,#0B1838)}
 .a5v5 .r2>.q5:only-child{grid-column:1/-1}
 .a5v5 .r2>.q5:only-child blockquote{max-width:34em}
+
+/* white footer strip (13 Dec 20:26): the line under the VENTURA card is white, navy text, muted secondary text, subtle hover.
+   The navy pop-out band still sits between the CTA card and the VENTURA card; the VENTURA card and the strip join on white,
+   split by a hairline, so no navy shows below the card. */
+.sbase{background:#fff;margin-top:0;padding-top:0}
+.scard{border-radius:0}
+.sbase .wrap{border-top:1px solid #E6E9EF}
+.sbase .fline{color:#6B7489}
+.sbase .fline>span:first-child{color:#0B1838}
+.sbase .fline a{color:#0B1838!important;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:color .2s,background-size .25s}
+.sbase .fline a:hover{color:#2F6FE4!important;background-size:100% 1px}
+.sbase .fline>a:last-child{color:#6B7489!important}
+.sbase .fline>a:last-child:hover{color:#0B1838!important}
+/* no navy sliver where the VENTURA card meets the white strip (fractional-pixel edge) */
+.zpop{background:linear-gradient(#0B1838 calc(100% - 40px),#fff calc(100% - 40px))}
