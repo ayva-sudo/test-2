@@ -60,3 +60,6 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 .dg4 .lst li a .lg{display:flex;align-items:center;justify-content:center;padding:0}
 .dg4 .lst li a .lg .t3{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;margin:0;padding:0;line-height:1;text-align:center}
 .dg4 .lst li a .lg .t3 small{display:block;margin:0;padding:0;line-height:1;font:400 10px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.72)}
+/* FAQs nav anchor: clear the glass nav (13 Dec) */
+#faq{scroll-margin-top:96px}
+@media (max-width:860px){#faq{scroll-margin-top:72px}}
