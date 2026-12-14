@@ -49,3 +49,6 @@ html body main#stage{margin-bottom:0!important;transform:none!important;border-r
 .sbase .fline>a:last-child:hover{color:#0B1838!important}
 /* no navy sliver where the VENTURA card meets the white strip (fractional-pixel edge) */
 .zpop{background:linear-gradient(#0B1838 calc(100% - 40px),#fff calc(100% - 40px))}
+/* case list (13 Dec 20:37): navy squares get breathing room matching the arrow side */
+.dg4 .lst ul li a{padding-left:28px;padding-right:28px}
+@media (max-width:860px){.dg4 .lst ul li a{padding-left:18px;padding-right:18px}}

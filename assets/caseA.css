@@ -52,3 +52,8 @@ ul.dots li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height
 .chd .cbtn{margin-top:32px}
 @media (max-width:860px){.chd .clead{margin-top:14px}.chd .cbtn{margin-top:22px}}
 .chd .h1{max-width:15.5em}
+/* quote v4 (13 Dec 20:39): blue side bar, small-caps attribution, full width, no button */
+.qv4{border-left:4px solid #2F81EE;padding:4px 0 4px 28px;margin-top:48px}
+.qv4 .csq{margin:0;font-weight:500;font-size:clamp(26px,2.6vw,38px);line-height:1.15;letter-spacing:-.03em;color:#0B1838;max-width:none}
+.qv4 .cby{margin-top:16px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#5B6475}
+@media (max-width:860px){.qv4{padding-left:20px;margin-top:36px}.qv4 .csq{font-size:24px}}
